@@ -97,7 +97,7 @@ export default function Home() {
     <div className="min-h-screen bg-gray-50 px-4 py-10">
       <div className="mx-auto max-w-md">
         <div className="mb-6 flex items-center justify-between">
-          <h1 className="text-2xl font-bold">メモ一覧</h1>
+          <h1 className="text-2xl font-bold text-blue-600">メモ一覧</h1>
           <button
             onClick={handleLogout}
             className="text-sm text-gray-500 hover:underline"
